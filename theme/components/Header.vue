@@ -6,7 +6,7 @@ export default {
   components: {
     SchemeSwitcher,
   },
-  beforeUnmount() {
+  beforeDestroy() {
     clearBodyLocks()
   },
   methods: {
